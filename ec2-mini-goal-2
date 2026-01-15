@@ -1,0 +1,28 @@
+# EC2 Web Server – Mini Goal 2
+
+## What I Built
+I launched an Amazon EC2 instance using Amazon Linux 2 and deployed a public web server using Nginx. 
+I secured SSH access and made the website accessible through the instance’s public IP.
+
+## Why Each Step Matters
+
+### EC2 Instance
+EC2 provides a virtual server in the cloud where applications can run.
+
+### Key Pair
+The key pair allows secure authentication to the EC2 instance without passwords.
+
+### Security Group
+The security group acts as a firewall to control inbound traffic.
+
+### SSH (Port 22)
+SSH was restricted to my own IP to prevent unauthorized access.
+
+### Nginx Installation
+Nginx was installed to serve web pages to users over HTTP.
+
+### HTTP (Port 80)
+Port 80 was opened so users could access the website publicly.
+
+### SSH Security
+SSH access was verified to ensure it was not open to the entire internet.
